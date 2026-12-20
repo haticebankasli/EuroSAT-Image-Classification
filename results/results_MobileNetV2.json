@@ -1,0 +1,9 @@
+{
+  "model": "MobileNetV2 (Transfer Learning)",
+  "test_acc": 0.9605555555555556,
+  "macro_f1": 0.9595410332244094,
+  "train_min": 19.137000926335652,
+  "params": 2236682,
+  "stage1_best_val_acc": 0.9023148148148148,
+  "stage2_best_val_acc": 0.9694444444444444
+}

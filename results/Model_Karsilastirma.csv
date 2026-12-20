@@ -1,0 +1,4 @@
+﻿Model,Test Accuracy (%),Macro F1 (%),Eğitim Süresi (dk),Parametre Sayısı
+SimpleCNN (sıfırdan),94.54,94.43,6.83,2387882
+ResNet50 (Transfer Learning),97.69,97.61,43.29,23528522
+MobileNetV2 (Transfer Learning),96.06,95.95,19.14,2236682
